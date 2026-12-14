@@ -59,7 +59,6 @@ Vengo del diseño, así que no miro los datos solo como números en una tabla: l
 | Curso Profesional de Adobe XD (10,5h) | Udemy | [🔗](https://drive.google.com/file/d/1iMBk-fKT_5ler8LBTBtQVQJoFYZkT6C9/view?usp=drivesdk) |
 | Curso Universitario Técnico en WordPress (150h · 6 ECTS) | UCAV / SEAS | [🔗](https://drive.google.com/file/d/1oIZcqdldOG9_DKh8G90e3R8H6n1SNr5K/view?usp=drivesdk) |
 | Autoedición, Diseño y Maquetación · InDesign (40h) | SERVEF · Generalitat Valenciana | [🔗](https://drive.google.com/file/d/12lC3lbon5TG-rFG7FjVlHbuIi01kdwG8/view?usp=drivesdk) |
-| Transformación Digital para el Empleo | Google Actívate / Digital Garage | [🔗](https://drive.google.com/file/d/1Se1T3qwGvpvQXqODCvpEQ4s0rbIu9Q3x/view?usp=drivesdk) |
 | Comercio Electrónico (E-Commerce) | Google Actívate / Digital Garage | [🔗](https://drive.google.com/file/d/1c9EBW9x35KtgU9wCyyRcvhESdkeTS5iq/view?usp=drivesdk) |
 | Curso Básico de Marketing Digital (40h) | Google Actívate / IAB Spain | [🔗](https://drive.google.com/file/d/1KNCp6KwypP7YB9PQ2kEEshYMFQpt8phi/view?usp=drivesdk) |
 | Técnico Auxiliar en Diseño Gráfico (639h + 255h prácticas) | SERVEF · Generalitat Valenciana | [🔗](https://drive.google.com/file/d/1-PzHMtNbAsfhOIyxhs1Qm4YxyGtNDkrQ/view?usp=drivesdk) |
