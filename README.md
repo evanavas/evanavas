@@ -18,15 +18,15 @@ Diseñadora visual con más de una década de experiencia, actualmente sumergida
 Exploro el cruce entre **ciencia, tecnología, datos y narrativa visual** —con un pie en el código y el otro en la visualización.
 
 
-## Laboratorio de Datos, IA y Diseño
+## 🔸// Laboratorio de Datos, IA y Diseño
 
 Este GitHub es mi **cuaderno de bitácora y laboratorio independiente**.
 
 Vengo del diseño, así que no miro los datos solo como números en una tabla: los busco como historias esperando a ser contadas. Mi objetivo es aterrizar ideas y datasets complejos en proyectos claros, visuales e interactivos usando programación, análisis y buen diseño.
 
-## Stack y Certificados
+## 🔸 // Stack y Certificados
 
-### Datos & Inteligencia Artificial
+### `>` Datos & Inteligencia Artificial
 
 ![Python](https://img.shields.io/badge/Python-1A1A1A?style=for-the-badge&logo=python&logoColor=F5A623)
 ![Pandas](https://img.shields.io/badge/Pandas-1A1A1A?style=for-the-badge&logo=pandas&logoColor=F5A623)
@@ -44,7 +44,7 @@ Vengo del diseño, así que no miro los datos solo como números en una tabla: l
 | Diseño de informes eficaces en Power BI | Microsoft Learn | [🔗](https://drive.google.com/file/d/1AISKLdu4iigSGY8nyd7_4sh9JBim_Sbb/view?usp=drivesdk) |
 | Google Analytics para Principiantes | Google Analytics Academy | [🔗](https://drive.google.com/file/d/1ew2IkhygAjV_uOO_OYWD7p2nmS-VLqG6/view?usp=drivesdk) |
 
-### Web, Diseño & Marketing Digital (Base)
+### `>` Web, Diseño & Marketing Digital
 
 ![WordPress](https://img.shields.io/badge/WordPress-1A1A1A?style=for-the-badge&logo=wordpress&logoColor=F4F1EA)
 ![HTML5](https://img.shields.io/badge/HTML5-1A1A1A?style=for-the-badge&logo=html5&logoColor=F4F1EA)
@@ -64,8 +64,7 @@ Vengo del diseño, así que no miro los datos solo como números en una tabla: l
 | Curso Básico de Marketing Digital (40h) | Google Actívate / IAB Spain | [🔗](https://drive.google.com/file/d/1KNCp6KwypP7YB9PQ2kEEshYMFQpt8phi/view?usp=drivesdk) |
 | Técnico Auxiliar en Diseño Gráfico (639h + 255h prácticas) | SERVEF · Generalitat Valenciana | [🔗](https://drive.google.com/file/d/1-PzHMtNbAsfhOIyxhs1Qm4YxyGtNDkrQ/view?usp=drivesdk) |
 
-
-## Proyectos en marcha
+## 🔸 // Proyectos en marcha
 
 | Proyecto | Línea de investigación | Estado |
 | :--- | :--- | :--- |
@@ -76,7 +75,7 @@ Vengo del diseño, así que no miro los datos solo como números en una tabla: l
 | **DARK EARTH** | Contaminación lumínica e imágenes satelitales | ⚪ Planificado |
 | **ROOTS** | Análisis demográfico y geográfico | ⚪ Planificado |
 
-## Mi enfoque
+## 🔸 // Mi enfoque
 
 **Aprender. Experimentar. Cuestionar. Documentar. Compartir.**
 
@@ -85,6 +84,3 @@ Trabajo con datos reales, herramientas *open-source* y metodologías reproducibl
 **Haciendo visible lo invisible.**
 
 🌐 [evanavas.dev](https://evanavas.dev)
-
-
-[![My Skills](https://skillicons.dev/icons?i=python,mysql,wordpress,html,css,ps,xd,git,github&theme=dark)](https://skillicons.dev)
