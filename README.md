@@ -1,24 +1,5 @@
 ### evanavas.dev
 # `EVA NAVAS` · Diseño Visual · Ciencia de Datos · IA
-![Python](https://img.shields.io/badge/Python-1A1A1A?style=for-the-badge&logo=python&logoColor=F5A623)
-![Pandas](https://img.shields.io/badge/Pandas-1A1A1A?style=for-the-badge&logo=pandas&logoColor=F5A623)
-![NumPy](https://img.shields.io/badge/NumPy-1A1A1A?style=for-the-badge&logo=numpy&logoColor=F5A623)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-1A1A1A?style=for-the-badge&logo=plotly&logoColor=F5A623)
-![Seaborn](https://img.shields.io/badge/Seaborn-1A1A1A?style=for-the-badge&logo=python&logoColor=F5A623)
-![Jupyter](https://img.shields.io/badge/JupyterLab-1A1A1A?style=for-the-badge&logo=jupyter&logoColor=F5A623)
-![SQL](https://img.shields.io/badge/SQL-1A1A1A?style=for-the-badge&logo=postgresql&logoColor=F5A623)
-![Google Analytics](https://img.shields.io/badge/Google_Analytics-1A1A1A?style=for-the-badge&logo=googleanalytics&logoColor=F5A623)
-![Kaggle](https://img.shields.io/badge/Kaggle-1A1A1A?style=for-the-badge&logo=kaggle&logoColor=F5A623)
-![VS Code](https://img.shields.io/badge/VS_Code-1A1A1A?style=for-the-badge&logo=visualstudiocode&logoColor=F4F1EA)
-![Git](https://img.shields.io/badge/Git-1A1A1A?style=for-the-badge&logo=git&logoColor=F4F1EA)
-![GitHub](https://img.shields.io/badge/GitHub-1A1A1A?style=for-the-badge&logo=github&logoColor=F4F1EA)
-![Power BI](https://img.shields.io/badge/Power_BI-1A1A1A?style=for-the-badge&logo=powerbi&logoColor=F5A623)
-![WordPress](https://img.shields.io/badge/WordPress-1A1A1A?style=for-the-badge&logo=wordpress&logoColor=F4F1EA)
-![HTML5](https://img.shields.io/badge/HTML5-1A1A1A?style=for-the-badge&logo=html5&logoColor=F4F1EA)
-![CSS3](https://img.shields.io/badge/CSS3-1A1A1A?style=for-the-badge&logo=css3&logoColor=F4F1EA)
-![Photoshop](https://img.shields.io/badge/Photoshop-1A1A1A?style=for-the-badge&logo=adobephotoshop&logoColor=F4F1EA)
-![Adobe XD](https://img.shields.io/badge/Adobe_XD-1A1A1A?style=for-the-badge&logo=adobexd&logoColor=F4F1EA)
-![InDesign](https://img.shields.io/badge/InDesign-1A1A1A?style=for-the-badge&logo=adobeindesign&logoColor=F4F1EA)
 
 Diseñadora visual con más de una década de experiencia, actualmente sumergida en la ciencia de datos, la programación y la inteligencia artificial.
 
@@ -89,4 +70,6 @@ Trabajo con datos reales, herramientas *open-source* y metodologías reproducibl
 
 **Haciendo visible lo invisible.**
 
-🌐 [evanavas.dev](https://eva-learning-lab-ds.devotednoodle8.chatgpt.site/)
+🌐 [Learning Lab](https://eva-learning-lab-ds.devotednoodle8.chatgpt.site/)
+🌐 [Cursos Gratis Datos e IA](https://evanavas.github.io/cursos-gratis-datos-ia/#/)
+🌐 [@evanavas.dev](https://https://www.instagram.com/evanavas.dev/)
