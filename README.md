@@ -89,4 +89,4 @@ Trabajo con datos reales, herramientas *open-source* y metodologías reproducibl
 
 **Haciendo visible lo invisible.**
 
-🌐 [evanavas.dev](https://evanavas.dev)
+🌐 [evanavas.dev](https://eva-learning-lab-ds.devotednoodle8.chatgpt.site/)
