@@ -12,6 +12,20 @@ Este GitHub es mi **cuaderno de bitácora y laboratorio independiente**.
 
 Vengo del diseño, así que no miro los datos solo como números en una tabla: los busco como historias esperando a ser contadas. Mi objetivo es aterrizar ideas y datasets complejos en proyectos claros, visuales e interactivos usando programación, análisis y buen diseño.
 
+## 🔸 // Mi enfoque
+
+**Aprender. Experimentar. Cuestionar. Documentar. Compartir.**
+
+Trabajo con datos reales, herramientas *open-source* y metodologías reproducibles. Aquí documento el camino tal cual es: experimentos que salen bien, errores de los que aprendo, descubrimientos y proyectos de investigación.
+
+**Haciendo visible lo invisible.**
+
+🌐 [Learning Lab](https://eva-learning-lab-ds.devotednoodle8.chatgpt.site/)
+
+🌐 [Cursos Gratis Datos e IA](https://evanavas.github.io/cursos-gratis-datos-ia/#/)
+
+🌐 [evanavas.dev](https://www.instagram.com/evanavas.dev/)
+
 ## 🔸 // Stack y Certificados
 
 ### `>` Datos & Inteligencia Artificial
@@ -62,14 +76,4 @@ Vengo del diseño, así que no miro los datos solo como números en una tabla: l
 | **DARK EARTH** | Contaminación lumínica e imágenes satelitales | ⚪ Planificado |
 | **ROOTS** | Análisis demográfico y geográfico | ⚪ Planificado |
 
-## 🔸 // Mi enfoque
 
-**Aprender. Experimentar. Cuestionar. Documentar. Compartir.**
-
-Trabajo con datos reales, herramientas *open-source* y metodologías reproducibles. Aquí documento el camino tal cual es: experimentos que salen bien, errores de los que aprendo, descubrimientos y proyectos de investigación.
-
-**Haciendo visible lo invisible.**
-
-🌐 [Learning Lab](https://eva-learning-lab-ds.devotednoodle8.chatgpt.site/)
-🌐 [Cursos Gratis Datos e IA](https://evanavas.github.io/cursos-gratis-datos-ia/#/)
-🌐 [evanavas.dev](https://www.instagram.com/evanavas.dev/)
