@@ -72,4 +72,4 @@ Trabajo con datos reales, herramientas *open-source* y metodologías reproducibl
 
 🌐 [Learning Lab](https://eva-learning-lab-ds.devotednoodle8.chatgpt.site/)
 🌐 [Cursos Gratis Datos e IA](https://evanavas.github.io/cursos-gratis-datos-ia/#/)
-🌐 [@evanavas.dev](https://https://www.instagram.com/evanavas.dev/)
+🌐 [evanavas.dev](https://www.instagram.com/evanavas.dev/)
